@@ -1452,6 +1452,34 @@ const SLOP_THREADS = [
   ["Hány ilyen projekted van?", "OP: Ez a negyedik.", "Az előző három?", "OP: Tanulópénz."],
   ["A „minden kritikát szívesen fogadok” és a kritikákra adott válaszaid nincsenek összhangban."],
   ["Lehet, hogy én öregszem, de nekem ez már összefolyik."],
+  ["Aki AI nélkül nem tudott appot csinálni, az AI-jal sem tud, csak gyorsabban."],
+  ["Az AI előtt mindenki kézzel írta a rossz kódot, tisztességesen.", "Kézműves spagetti.", "Annak legalább volt íze."],
+  ["Két mondatban írd le, miről szól, make no mistakes.", "OP: Ez egy app.", "Volt még egy mondatod."],
+  ["Kétszer gyorsabban jutottál el ugyanoda, ahová nem kellett volna elindulni."],
+  ["Megkérdeztem Claude-ot, mit gondol róla. Szerinte zseniális.", "Neki minden zseniális.", "^Akkor is jólesett helyetted."],
+  ["Okos vagyok, mert a GPT megdicsért, és két hét alatt nyolc iparág szakértője lettem.", "Nálam tizenegy.", "Én már tanácsadok."],
+  ["Bocs, de te itt nem fejlesztő vagy, hanem futár a chat meg a git között.", "OP: Prompt engineer.", "Biciklivel vagy anélkül?"],
+  ["Ha holnap lekapcsolják a Claude-ot, ki tudsz javítani ebben egy elgépelést?", "OP: Van Codexem is."],
+  ["És ha megkérdezlek, mit csinál a 40. sor?", "OP: Megkérdezem.", "Kit?", "OP: Hát őt."],
+  ["Skill issue.", "Kinél?", "Válassz."],
+  ["Mondjuk azt senki nem ígérte, hogy az AI jó ötletet is ad."],
+  ["Kézműves kód. Tíz év múlva piacon fogják árulni, kosárból."],
+  ["Az AI-tól senki nem lett jobb fejlesztő, csak több."],
+  ["Nem a kód a baj, hanem hogy most már semmi nem tart vissza senkit."],
+  ["Régen legalább a végére rájött az ember, hogy nem kell. Most hamarabb kész, mint hogy rájönnél."],
+  ["Beletettem a posztot egy AI-detektorba. 100%. Beletettem a kommenteket is, inkább nem mondom."],
+  ["Elolvastad, mielőtt kiraktad?", "OP: Átfutottam.", "Te vagy ő?"],
+  ["Vége a szakmának.", "Ezt tegnap is írtad.", "^Tegnap is vége volt."],
+  ["Öt-tíz év múlva ebből fogok jól megélni.", "Ilyen appokból?", "^A helyreállításukból."],
+  ["Működik, tehát jó. Ugyanezt mondta a villanyszerelő is nálunk."],
+  ["Attól függ, működik-e, hogy páros vagy páratlan hét van.", "OP: Ez ismert hiba."],
+  ["@Nem egy promptból", "Ahhoz képest, hogy „nem egy promptból készült”, nagyon egy promptnak néz ki."],
+  ["Ez most irónia vagy komoly? Tényleg nem tudom eldönteni.", "Én sem, pedig én fejlesztek ilyeneket."],
+  ["Hibaüzenet: hiányzik egy csomag. Oda van írva, melyik.", "OP: Bemásoltam az AI-nak, dolgozik rajta."],
+  ["Remek, még egy dolog, amit nem ért senki, az sem, aki csinálta."],
+  ["Meg kellett volna kérdezni egy embert is.", "OP: Megkérdeztem a páromat.", "És?", "OP: Azt mondta, menjek ki kicsit."],
+  ["Szombat van, tesó, csinálj valami mást az életeddel.", "OP: Ez az a valami más."],
+  ["Mondd neki, hogy „fix it”. Nálam is mindig az oldja meg.", "OP: Mondtam. Most kettő van belőle."],
 ];
 
 const WASTE_THREADS = [
@@ -1473,9 +1501,38 @@ const WASTE_THREADS = [
   ["Elfogyott a heti limitem munka közben. Most már látom, ki használta el."],
   ["Kétszázmilliárd dollárnyi GPU, és a végén itt egy lista, amit ki lehet pipálni vagy nem."],
   ["A gyerekeim majd megkérdezik, mire ment el az ivóvíz. Elmentettem a linket."],
+  ["Nálunk a marketinges égeti el a cég heti tokenjét keddre, de legalább ő nem posztol róla."],
+  ["Kétszáz dollár havonta, hogy legyen egy appod, ami nullát hoz.", "OP: API-áron négyezer lenne.", "Akkor gratulálok a megtakarításhoz."],
+  ["A közös token elfogyott, úgyhogy hétfőig kézzel írok kódot, mint az állatok. Köszi."],
+  ["Mennyi volt a villanyszámla?", "OP: Az az Anthropicnál jön.", "Az nekünk jön, csak másképp hívják."],
+  ["Az én gépemben 16 giga RAM van, mert a többit elvitte ez."],
+  ["Rust-ban is újraírathatnád, hátha marad még a bolygóból.", "OP: Már fut."],
+];
+
+const DEBATE_THREADS = [
+  ["Ha működik, teljesen mindegy, ki írta a kódot.", "Amíg működik.", "^Most működik.", "^Most.", "^Jó, de most tényleg."],
+  ["Na, megjött a heti AI-fikázás a kommentekbe.", "Senki nem az AI-t fikázza, hanem az appot.", "^De azt az AI írta.", "^Ezt most te mondtad."],
+  ["Nem az AI veszi el a munkádat, hanem az, aki jobban használja.", "Aki ezt az appot csinálta?", "^Nem feltétlenül ő.", "^Akkor nyugodtan alszom."],
+  ["Aki ma kézzel ír kódot, az lemaradt.", "Miről?", "^A fejlődésről.", "^Láttam. Fent van a posztban."],
+  ["Te rosszul használod az AI-t.", "És ki használja jól?", "^Én.", "^Érdekes, mindenki ezt mondja, és mindenki magáról."],
+  ["Régen is csináltak az emberek fölösleges programokat.", "Igen, de ahhoz hónapokig kellett szenvedni.", "^És az jobb volt?", "^Kevesebb volt belőle."],
+  ["Négy éve még egy fejszámolást is elrontott, most meg appot ír.", "Az appban is elrontja.", "^De már szép felülettel.", "^Ezt aláírom."],
+  ["Egy repülőre, amit ez írt, nem ülnék fel.", "Ez egy app.", "^Erre sem ülnék fel.", "Az ember is ír hibás kódot.", "^De ő legalább szégyelli."],
+  ["Aki nem érti a kódot, az ne adja ki.", "A főnököm sem érti, mégis kiadja.", "^Ő a főnök.", "^Akkor OP is az, csak agentjei vannak."],
+  ["Papíron kellene kódoltatni mindenkit, mielőtt posztolhat.", "Papíron a szintaxist méred, nem a gondolkodást.", "^Már az is haladás lenne.", "^Jó, ebben van valami."],
+  ["Szerintem ez egy eszköz, tudni kell használni.", "A fűrész is eszköz.", "^Pontosan.", "^A fűrésszel nem posztol senki naponta."],
+  ["Ne bántsátok, legalább csinált valamit.", "Pont ez a baj.", "^Te mit csináltál?", "^Semmit. Én ezzel járultam hozzá."],
+  ["Kevesebb hibát ír, mint egy junior.", "Csak ötvenszer annyi kódot.", "^Az arány akkor is jobb.", "^A darab viszont nem arány."],
+  ["Az AI most a legrosszabb, ami valaha lesz. Innen csak javul.", "Az app is?", "^Az app nem AI.", "^Akkor ki írta?", "^Jó, hagyjuk."],
+  ["Juniort már senki nem vesz fel, mert ezt az AI megcsinálja.", "Ezt a junior sem csinálta volna meg.", "^Mert nem tudta volna?", "^Mert megkérdezte volna, minek."],
+  ["Olvastad egyáltalán a posztot?", "Nem, összefoglaltattam.", "^És mit írt?", "^Hogy olvassam el."],
+  ["A megrendelőt nem érdekli, hogyan készült.", "Van megrendelő?", "^Elvileg beszélek.", "^Elvileg működik is."],
+  ["Mindjárt jön valaki, hogy ő harminc éve van a szakmában.", "Harminc éve vagyok a szakmában.", "^Na.", "^És ilyet még én sem láttam, pedig 2001-ben volt egy portálunk."],
 ];
 
 const HYPE_THREADS = [
+  ["Kiváló kérdés! Mielőtt válaszolnék, döntsd el, melyik nyelven szeretnéd, mert a poszt félig angolul van."],
+  ["Beszél itt még valaki magyarul?", "Builderek vagyunk, bro.", "Tehát nem."],
   ["Kubernetes. Ehhez.", "OP: Fel kell készülni a skálázódásra.", "Mennyi felhasználó van?", "OP: Négy."],
   ["Végigolvastam, és még mindig nem tudom, mit csinál.", "OP: Egy AI-natív élményréteg.", "Köszönöm, így már kevésbé."],
   ["Az emojik számából ítélve Claude.", "GPT. A Claude kevesebb rakétát tesz bele.", "Szomorú, hogy ezt már meg tudjuk különböztetni."],
@@ -1502,6 +1559,18 @@ const NORMAL_THREADS = [
   ["Tesztelőnek jelentkezem, ha kell.", "OP: Írtam privátban!"],
   ["[törölt]", "Ezt miért törölték?", "Igaza volt, csak csúnyán."],
   ["Milyen modellel?", "OP: Opus, a végén Sonnet, mert elfogyott a keret."],
+  ["Nem tudom, mit keresek itt, de megtaláltam."],
+  ["Hülye kérdés, de ez tényleg megtörténik, vagy csak én öregedtem meg?", "Mindkettő."],
+  ["Jaj, pont ilyen kellett. Holnap elfelejtem, de most örülök."],
+  ["Üdv a felnőttek világában.", "Itt miért van mindenki pizsamában?"],
+  ["Nem vagyok szakmabeli, csak feldobta a Reddit. Mi az a stack?", "Amit a poszt végén senki nem olvas el."],
+  ["Melyik cég? Jelentkezem.", "OP: Ez egy hobbiprojekt.", "Az is fizet annyit, mint a mostani."],
+  ["Szakmabeliként mondom: láttam már rosszabbat is, azért fizettek is."],
+  ["Bocs a helyesírásért, telefonról írok: jó.", "Egy szó volt.", "^Azért."],
+  ["Csak a kommentekért jöttem.", "Itt van a termék."],
+  ["Elolvastam, elgondolkodtam, bezártam. Ebben a sorrendben ritka."],
+  ["Imádkozz, hogy kidurranjon a lufi.", "És utána?", "^Utána olcsó lesz a RAM."],
+  ["Három nappal később is érdemes kommentelni?", "Nem, de már mindegy."],
 ];
 
 const WEB_THREADS = [
@@ -1523,6 +1592,7 @@ const PAID_THREADS = [
   ["Ha ennyi idő alatt elkészült, miért kellene fizetnem érte?", "OP: A szerver is pénzbe kerül.", "GitHub Pages?"],
 ];
 const OPEN_THREADS = [
+  ["A README-ben 14 emoji van, és egy sincs azok közül, ami a telepítést magyarázná."],
   ["Megnéztem a repót. Egyetlen commit: „initial commit”, 214 fájl."],
   ["Ment egy PR, elgépelés a README-ben.", "OP: Az agent elutasította."],
 ];
@@ -1610,36 +1680,41 @@ function generatePost(seed) {
     return { user: u, op: false, avatar: pick(AVATARS), hue: int(0, 359) };
   };
   const hype = format === "hype";
-  const waste = !/nincs (LLM|AI)|AI-t a tesztekhez|emberek írták|SIMD-részt/.test(t.ai) && chance(0.7);
+  const ai = !/nincs (LLM|AI)|AI-t a tesztekhez|emberek írták|SIMD-részt/.test(t.ai);
+  const waste = ai && chance(0.7);
   const post = title + "\n" + body;
-  const own = theme.threads
+  const fitting = (threads) => threads
     .filter(([first]) => !first.startsWith("@") || post.includes(first.slice(1)))
     .map((thread) => (thread[0].startsWith("@") ? thread.slice(1) : thread));
-  const shared = [
+  const own = fitting(theme.threads);
+  const shared = fitting([
     ...SLOP_THREADS,
     ...(web ? WEB_THREADS : []),
     ...(paid ? PAID_THREADS : []),
     ...(open ? OPEN_THREADS : CLOSED_THREADS),
-  ];
+  ]);
 
   const score = (text, max) =>
     chance(PRAISE.test(text) ? 0.65 : 0.12) ? -int(1, 38) : int(1, Math.max(3, max));
   const toComment = (texts) => {
     const asker = stranger();
+    const speakers = [];
     const build = (i, votes) => {
       const op = texts[i].startsWith("OP: ");
       const who = op ? { user, op: true, avatar, hue }
+        : texts[i].startsWith("^") ? speakers[i - 2]
         : i === 0 || texts[i - 1].startsWith("OP: ") ? asker : stranger();
+      speakers[i] = who;
       return {
         ...who,
         votes: op ? int(-24, 9) : votes,
-        text: op ? texts[i].slice(4) : texts[i],
+        text: texts[i].replace(/^(OP: |\^)/, ""),
         replies: i + 1 < texts.length ? [build(i + 1, score(texts[i + 1], votes < 0 ? 60 : votes))] : [],
       };
     };
     return build(0, score(texts[0], 140));
   };
-  const comments = [...sample(own, int(3, 4)), ...sample(hype ? HYPE_THREADS : [], 3), ...sample(waste ? WASTE_THREADS : [], 1), ...sample(shared, hype ? 2 : int(4, 5)), ...sample(NORMAL_THREADS, int(1, 2))]
+  const comments = [...sample(own, int(3, 4)), ...sample(hype ? HYPE_THREADS : [], 3), ...sample(waste ? WASTE_THREADS : [], 1), ...sample(ai && chance(0.6) ? DEBATE_THREADS : [], 1), ...sample(shared, hype ? 2 : int(4, 5)), ...sample(NORMAL_THREADS, int(1, 2))]
     .map(toComment)
     .sort((a, b) => b.votes - a.votes);
   const count = (list) => list.reduce((n, x) => n + 1 + count(x.replies), 0);
